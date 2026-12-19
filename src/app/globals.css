@@ -1,0 +1,44 @@
+@import "tailwindcss";
+
+:root {
+  --bg: #ffffff;
+  --fg: #171717;
+}
+
+@theme inline {
+  --color-bg: var(--background);
+  --color-fg: var(--foreground);
+  --font-arimo: var(--font-arimo);
+  --font-space-grotesk: var(--font-space-grotesk);
+  --font-instrument-serif: var(--font-instrument-serif);
+}
+
+@media (prefers-color-scheme: dark) {
+  :root {
+    --bg: #0a0a0a;
+    --fg: #ededed;
+  }
+}
+
+@layer base {
+  html {
+    scroll-behavior: smooth;
+    overflow-x: clip;
+  }
+
+  body {
+    background: var(--bg);
+    color: var(--fg);
+    /* font-family: Arial, Helvetica, sans-serif; */
+    font-family: var(--font-arimo);
+  }
+}
+
+@layer components {
+  /* RGB Chromatic Aberration Text Shadow */
+  .text-glitch {
+    text-shadow:
+      -1.5px 0 0 rgba(0, 200, 255, 0.6),
+      1.5px 0 0 rgba(255, 80, 0, 0.6);
+  }
+}
