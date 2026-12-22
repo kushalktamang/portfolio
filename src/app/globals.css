@@ -1,23 +1,16 @@
 @import "tailwindcss";
 
 :root {
-  --bg: #ffffff;
-  --fg: #171717;
+  --bg: #10120f;
+  --fg: #ececea;
 }
 
 @theme inline {
-  --color-bg: var(--background);
-  --color-fg: var(--foreground);
+  --color-bg: var(--bg);
+  --color-fg: var(--fg);
   --font-arimo: var(--font-arimo);
   --font-space-grotesk: var(--font-space-grotesk);
   --font-instrument-serif: var(--font-instrument-serif);
-}
-
-@media (prefers-color-scheme: dark) {
-  :root {
-    --bg: #0a0a0a;
-    --fg: #ededed;
-  }
 }
 
 @layer base {
