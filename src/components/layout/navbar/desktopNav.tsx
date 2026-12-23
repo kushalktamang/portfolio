@@ -1,6 +1,7 @@
 "use client";
 
 import Github from "@/_assets/svg/github";
+import Motion from "@/components/ui/motion";
 import Link from "next/link";
 import { usePathname } from "next/navigation";
 
@@ -15,7 +16,7 @@ function DesktopNav() {
   const active = (href: string) =>
     pathname === href || (href !== "/" && pathname.startsWith(`${href}/`));
   return (
-    <nav
+    <Motion
       aria-label="navbar"
       className="fixed inset-x-0 top-0 z-30 flex items-center justify-center gap-9 pt-8 max-lg:hidden font-instrument-serif text-2xl lowercase transition-colors duration-200 [view-transition-name:site-nav] bg-background"
     >
@@ -38,7 +39,7 @@ function DesktopNav() {
           <Github size={20} />
         </Link>
       </span>
-    </nav>
+    </Motion>
   );
 }
 

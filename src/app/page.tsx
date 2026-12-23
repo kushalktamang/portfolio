@@ -1,5 +1,6 @@
 import DesktopNav from "@/components/layout/navbar/desktopNav";
 import MobileNavbar from "@/components/layout/navbar/mobileNav";
+import Profile from "@/components/layout/profile/profile";
 
 function Home() {
   return (
@@ -9,7 +10,9 @@ function Home() {
     >
       <MobileNavbar />
       <DesktopNav />
-      {/* <h1 className="text-5xl text-center p-10">portfolio/kushalktamang</h1> */}
+      <main className="relative z-20 flex min-h-0 flex-1 flex-col">
+        <Profile />
+      </main>
     </section>
   );
 }
