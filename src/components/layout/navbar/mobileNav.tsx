@@ -1,7 +1,6 @@
 "use client";
 
 import ExternalLink from "@/_assets/svg/externalLink";
-import Github from "@/_assets/svg/github";
 import { motion, AnimatePresence } from "motion/react";
 import Link from "next/link";
 import { useState } from "react";
@@ -22,7 +21,7 @@ function MobileNavbar() {
     <nav>
       <div
         id="navbar-mobile"
-        className="fixed top-[3vw] left-[3vw] right-[3vw] z-50 lg:hidden rounded bg-[#191C17] border border-fg/5"
+        className="fixed top-[3vw] left-[3vw] right-[3vw] z-50 lg:hidden rounded-full bg-[#191C17] border border-fg/5"
       >
         <button
           onClick={() => setOpen((v) => !v)}
@@ -49,7 +48,7 @@ function MobileNavbar() {
             animate={{ opacity: 1 }}
             exit={{ opacity: 0 }}
             transition={{ duration: 0.2 }}
-            className="fixed inset-0 z-40 flex flex-col lg:hidden"
+            className="fixed inset-0 z-40 flex flex-col lg:hidden bg-bg"
             style={{ backgroundColor: bg }}
           >
             <div className="flex-1 flex flex-col items-center justify-center mt-4">
@@ -67,7 +66,7 @@ function MobileNavbar() {
                   <Link
                     href={link.href}
                     onClick={() => setOpen(false)}
-                    className="font-playfairDisplay font-bold text-[10vw] leading-[17vw] block text-start uppercase font-arimo"
+                    className="font-playfairDisplay font-bold text-[5vw] leading-[8vw] block text-start uppercase font-arimo"
                     style={{ color: fg }}
                   >
                     {link.label}
@@ -76,7 +75,7 @@ function MobileNavbar() {
               ))}
             </div>
 
-            <div className="shrink-0 flex justify-center items-center gap-[8vw] pb-[10vh]">
+            <div className="shrink-0 flex justify-center items-center gap-[5vw] pb-[10vh]">
               {SOCIAL_LINKS.map((link) => (
                 <a
                   key={link.href}
@@ -87,7 +86,11 @@ function MobileNavbar() {
                   style={{ color: fgDim }}
                 >
                   {link.label}
-                  {link.label === "GitHub" ? <Github size="3vw" /> : <ExternalLink size="3vw" />}
+                  {link.label === "GitHub" ? (
+                    <ExternalLink size="3vw" />
+                  ) : (
+                    <ExternalLink size="3vw" />
+                  )}
                 </a>
               ))}
             </div>
