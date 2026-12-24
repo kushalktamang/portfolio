@@ -15,7 +15,7 @@ const Profile = () => {
           <Motion className="flex items-center">
             <div
               data-text="Kushal Tamang"
-              className="text-3xl md:text-3xl leading-none text-foreground flex items-center justify-center font-instrument-serif gap-1 text-glitch"
+              className="text-3xl md:text-3xl leading-none text-fg flex items-center justify-center font-instrument-serif gap-1 text-glitch"
             >
               <span className="tracking-wider">kushal tamang</span>
               <span>
@@ -24,7 +24,7 @@ const Profile = () => {
             </div>
           </Motion>
 
-          <Motion className="text-foreground leading-[0.9] text-2xl md:text-7xl flex justify-start items-start gap-2 font-instrument-serif tracking-wide uppercase">
+          <Motion className="text-fg leading-[0.9] text-2xl md:text-7xl flex justify-start items-start gap-2 font-instrument-serif tracking-wide lowercase">
             <span className="text-xl">Software</span>
             <span className="text-xl">Developer</span>
           </Motion>
